@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --name DijitalOptikPro --add-data "index.html;." --add-data "pdf.min.js;." --add-data "pdf.worker.min.js;." --add-data "icon.svg;." --collect-all rapidocr_onnxruntime" app.py
